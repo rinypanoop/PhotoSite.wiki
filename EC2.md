@@ -123,7 +123,7 @@ So, we uninstalled the Ruby.
 
 
 ## STEP 14:
-Installed the other version of Ruby with the previously missing gems.
+Installed other version of Ruby with the previously missing gems.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-21.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-21.png)
@@ -148,11 +148,16 @@ Finally, the application started working on the EC2 Ubuntu server.
 
 
 ## STEP 17:
-Finally, the application started working on the EC2 Ubuntu server.
+When we accessed the page, we got the following logs on the terminal.
 
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-23.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-23.png
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png
+
+
+
+## STEP 18:
+
 
 
 

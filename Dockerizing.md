@@ -2,11 +2,11 @@
 
 Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications.
 
-This document describes how to build a docker image and 
+This document describes how to install, build a docker image, push the docker images to docker hub, pull the image and start the conatiner.
 
 # Build a Docker image
 
-Photosite project required to store images in S3 and use those images in the Photosite web application. Following steps shows, how to upload images to S3.
+Docker allows you to package up an application or service with all of its dependencies into a standardized unit. This unit is typically labeled as a Docker image.
 
 
 ## STEP 1: 
@@ -19,7 +19,7 @@ Before I installed Docker Engine for the first time on the EC2 machine, I had to
 
 
 ## STEP 2: 
-Installed the Docker Engine and in order to verify the Docker Engine is installed correctly run the hello-world image. The command _$ sudo docker run hello-world_ downloads a test image and runs it in a container which when runs, it prints an informational message and exits.
+Installed the Docker Engine and in order to verify the Docker Engine is installed correctly run the hello-world image. The command **_$ sudo docker run hello-world_** downloads a test image and runs it in a container which when runs, it prints an informational message and exits.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-2.png)
@@ -56,6 +56,7 @@ Push the newly built docker image to Docker Hub.
 
 
 
+
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-7.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-7.png)
 
 
@@ -75,6 +76,7 @@ Pull the image from docker hub to ubuntu server to run.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-9.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-9.png)
+
 
 
 ## STEP 8:

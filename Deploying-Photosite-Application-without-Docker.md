@@ -77,7 +77,9 @@ When we accessed the page, we got the following logs on the terminal.
 
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png)
+
+
 
 
 

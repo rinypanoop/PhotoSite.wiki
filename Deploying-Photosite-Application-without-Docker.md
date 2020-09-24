@@ -84,7 +84,7 @@ When we accessed the page, we got the following logs on the terminal.
 
 
 ## STEP 10:
-Running the Photosite application on the browser.
+Running the Photosite application on the browser. (Note here that the IP address showed in the following screenshot is the Elastic IP address used to solve the special issue 2.)
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/app_pages/app-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/app_pages/app-2.png)

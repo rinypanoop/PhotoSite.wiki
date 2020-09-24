@@ -69,3 +69,20 @@ The image got published in the Docker Hub.
 
 
 
+## STEP 7:
+Pull the image from docker hub to ubuntu server to run.
+
+
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-9.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-9.png)
+
+
+## STEP 8:
+Start the container.
+
+
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-10.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-10.png)
+
+
+

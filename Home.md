@@ -16,11 +16,11 @@ Amazon EC2 is a web service from AWS that provides secure, scalable compute capa
 Amazon Simple Storage Service(S3) is a storage for the Internet. Using the web services interface provided, we can store and retrieve any amount of data, at any time, from anywhere on the web. User images in PhotoSite application are stored in S3.
 
 **Docker**
-Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure. PhotoSite application is dockerized and deployed in EC2.
+Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure. PhotoSite application is Dockerized and deployed in EC2.
 
 **URL to YouTube Video** : 
 
-**Create docker image of PhotoSite application** : [https://github.com/rinypanoop/PhotoSite/wiki/Creating-the-Docker-Image](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage) 
+**URL to, how PhotoSite application is Dockerized** : [https://github.com/rinypanoop/PhotoSite/wiki/Dockerize-Photosite-Application-(Docker-Image)](https://github.com/rinypanoop/PhotoSite/wiki/Dockerize-Photosite-Application-(Docker-Image))
 
 # SECTION 2
 

@@ -1,18 +1,47 @@
 # Introduction
 
-Amazon Simple Storage Service(S3) is a storage for the Internet. Using the web services interface provided, we can store and retrieve any amount of data, at any time, from anywhere on the web. You need to create a bucket in S3 to store data like photos, videos, documents etc. You can create more than one bucket to organize your data.
+Amazon EC2 is a web service from AWS that provides secure, scalable compute capacity in the cloud. Amazon EC2’s has web service interface, which allows you to get and configure compute capacity with minimal effort. This interface helps to control of the computing resources. You can create an EC2 from a variety of available operating systems, number of cpus, etc. Cost of using these services varies according to the infrastructure we use.
 
 
 # Deploy to EC2
 
 
 ## STEP1: 
-Open Amazon S3 web interface to create buckets. This can be accessed/navigated from Services in AWS console.
+Open **Launch a virtual machine** from the AWS Console web interface used to launch EC2 instance and select an _Ubuntu_ server (64-bit x86).
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-1.png)
 
 
 
 ## STEP2: 
-Create a bucket for your data by providing a name for the bucket.
+Choose a General purpose _**t2.micro**_ from the list of available instance types and _Review and Launch_.
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-2.png)
+
+## STEP3:
+Do some preliminary settings and configurations required to Launch the EC2 Instance.
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-3.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-3.png)
+
+ 
+## STEP4: 
+Download the key-pair which will be further used to login to the EC2 instance using SSH.
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-4.png)
+
+
+## STEP5:
+The EC2 instance is launched and is running now.
+ 
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-6.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-6.png)
+
+
+## STEP6:
+
+ 
+## STEP7:
+
+ 
+## STEP8: 
+
 

@@ -17,3 +17,8 @@ Amazon Simple Storage Service(S3) is a storage for the Internet. Using the web s
 
 **Docker**
 Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure. PhotoSite application is dockerized and deployed in EC2.
+
+**URL to YouTube Video** : 
+
+**Create docker image of PhotoSite application  ** :  
+

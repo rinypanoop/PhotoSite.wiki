@@ -1,9 +1,11 @@
+# Introduction
+After launching an EC2 instance and connecting to it successfully, we now need to deploy our Photosite application onto the Ubuntu server. In order to achieve this part, we will have to install all necessary softwares required to successfully run a Ruby On Rails Application (Photosite) like - Ruby, Rails, Yarn, etc. 
+
+In this document, we cover all these software installation screenshots, displaying the respective commands used,  as well as the deployment of the source code from Github. Finally, we will also see the running home page of the application.
 
 
 
-
-
-## STEP 9:
+## STEP 1:
 Installed Ruby on Ubuntu server referring to the page - https://linuxize.com/post/how-to-install-ruby-on-ubuntu-18-04/ 
 
 
@@ -15,14 +17,14 @@ Installed Ruby on Ubuntu server referring to the page - https://linuxize.com/pos
 
 
 
-## STEP 10:
+## STEP 2:
 Installing Rails on the Ubuntu server.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-17.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-17.png)
 
 
-## STEP 11:
+## STEP 3:
 Deploying the source code from Github to EC2 server.
 
 
@@ -31,7 +33,7 @@ Deploying the source code from Github to EC2 server.
 
 
 
-## STEP 12:
+## STEP 4:
 When we tried to start the application on EC2, we faced some issues.
 
 
@@ -39,7 +41,7 @@ When we tried to start the application on EC2, we faced some issues.
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-19.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-19.png)
 
 
-## STEP 13:
+## STEP 5:
 So, we uninstalled the Ruby.
 
 
@@ -47,14 +49,14 @@ So, we uninstalled the Ruby.
 
 
 
-## STEP 14:
+## STEP 6:
 Installed other version of Ruby with the previously missing gems.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-21.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-21.png)
 
 
-## STEP 15:
+## STEP 7:
 Updated the Yarn package.
 
 
@@ -63,7 +65,7 @@ Updated the Yarn package.
 
 
 
-## STEP 16:
+## STEP 8:
 Finally, the application started working on the EC2 Ubuntu server.
 
 
@@ -72,12 +74,20 @@ Finally, the application started working on the EC2 Ubuntu server.
 
 
 
-## STEP 17:
+## STEP 9:
 When we accessed the page, we got the following logs on the terminal.
 
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png)
+
+
+
+## STEP 10:
+Running the Photosite application on the browser.
+
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/app_pages/app-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/app_pages/app-2.png)
 
 
 

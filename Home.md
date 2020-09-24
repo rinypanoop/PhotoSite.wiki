@@ -6,6 +6,7 @@ This document describes a simple web application(PhotSite) developed in Ruby on 
 ### Purpose
 The purpose of this project is to get introduced to the cloud computing(EC2), Infrastructure as a Service(AWS), data storage(S2), containerization(Docker), Database(SQLLite), RubyMine an Integrated development environment(IDE) etc.
 
+### Photosite Application
 **Ruby On Rails**
 Ruby on Rails, or Rails, is a server-side web application framework written in Ruby under the MIT License. Rails is a model–view–controller framework, providing default structures for a database, a web service and web pages. PhotoSite application is developed using Ruby On Rails. 
 

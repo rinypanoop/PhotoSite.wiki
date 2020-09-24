@@ -22,3 +22,7 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 **Create docker image of PhotoSite application** : [https://github.com/rinypanoop/PhotoSite/wiki/Creating-the-Docker-Image](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage) 
 
+# SECTION 2
+
+URL to access Photosite application running in EC2 : [http://34.194.149.201:3000/users/index](http://34.194.149.201:3000/users/index)
+URL to screenshots of Photosite Application deployed as in EC2:  https://github.com/rinypanoop/PhotoSite/wiki/Deploying-PhotoSite-Application-as-a-Docker-Container

@@ -20,5 +20,5 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 **URL to YouTube Video** : 
 
-**Create docker image of PhotoSite application  ** : [https://github.com/rinypanoop/PhotoSite/wiki/Creating-the-Docker-Image](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage) 
+**Create docker image of PhotoSite application** : [https://github.com/rinypanoop/PhotoSite/wiki/Creating-the-Docker-Image](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage) 
 

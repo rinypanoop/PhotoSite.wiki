@@ -2,7 +2,7 @@
 
 Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications.
 
-This document describes how to install, build a docker image, push the docker images to docker hub, pull the image and start the conatiner.
+This document describes how to install, build a docker image, push the docker images to docker hub.
 
 # Build a Docker image
 
@@ -68,23 +68,6 @@ The image got published in the Docker Hub.
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-8.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-8.png)
 
-
-
-## STEP 7:
-Pull the image from docker hub to ubuntu server to run.
-
-
-
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-9.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-9.png)
-
-
-
-## STEP 8:
-Start the container.
-
-
-
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-10.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-10.png)
 
 
 

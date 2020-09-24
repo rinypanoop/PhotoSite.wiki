@@ -10,3 +10,7 @@ Amazon EC2 is a web service from AWS that provides secure, scalable compute capa
 Amazon Simple Storage Service(S3) is a storage for the Internet. Using the web services interface provided, we can store and retrieve any amount of data, at any time, from anywhere on the web. You need to create a bucket in S3 to store data like photos, videos, documents etc. You can create more than one bucket to organize your data.
 
 Purpose of this project is to get introduced to the cloud computing, Infrastructure as a Service, data storage, containerization etc.
+
+
+# Docker
+Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications. By taking advantage of Docker’s methodologies for shipping, testing, and deploying code quickly, you can significantly reduce the delay between writing code and running it in production.

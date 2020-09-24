@@ -1,6 +1,10 @@
-# Introduction
+# SECTION 1
+
+## Introduction
 
 The objective of this project is to develop simple web application(PhotSite) in Ruby on Rails using SQLite database and deploy into an Amazon EC2 instance. RubyMine is used as the Integrated development environment(IDE). Rails is a model–view–controller framework, providing default structures for a database, a web service and web pages. This project uses static files(images) and that will be hosted on Amazon S3 bucket.
+
+
 
 # Technologies
 ## Amazon EC2

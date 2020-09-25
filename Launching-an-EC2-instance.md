@@ -58,7 +58,7 @@ Configure Security groups and edit the Inbound Rules.
 Get the SSH command to login from the terminal using the following window.
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-8.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-8.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-25.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-25.png)
 
 
 
@@ -67,14 +67,8 @@ Get the SSH command to login from the terminal using the following window.
 Now login to EC2 instance using the downloaded key-pair.
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-9.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-9.png)
 
-
-
-Using the command **ssh -i "csueb.fall.2020.web.pem" ubuntu@ec2-54-237-34-101.compute-1.amazonaws.com** we will get into EC2 Ubuntu server console.
-
-
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-10.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-10.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-26.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-26.png)
 
 
 

@@ -41,7 +41,7 @@ NA
 
 1. **URL to YouTube Video:** 
 1. **URL to setup of EC2 instance with Ruby on Rails:** 
-1. **URL to setup of EC2 instance with PhotoSite files on S3:** [https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage)
+1. **URL to setup of EC2 instance with PhotoSite files on S3:** [https://S3-Storage](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage)
 1. **URL to AWS console where deploy EC2 instance:**
 1. **URL to access Photosite application running in EC2:** [http://34.194.149.201:3000/users/index](http://34.194.149.201:3000/users/index)
 

@@ -6,9 +6,9 @@ This document describes how to install Docker, build a docker image and push the
 
 
 
-### Installer Docker
+## Installer Docker
 
-## STEP 1: 
+### STEP 1: 
 Installing Docker Engine onto the Ubuntu server (page referred - https://docs.docker.com/engine/install/ubuntu/). 
 Before I installed Docker Engine for the first time on the EC2 machine, I had to set up the Docker repository. Afterward, I could install and update Docker from the repository.
 
@@ -17,17 +17,17 @@ Before I installed Docker Engine for the first time on the EC2 machine, I had to
 
 
 
-## STEP 2: 
+### STEP 2: 
 Installed the Docker Engine and in order to verify the Docker Engine is installed correctly run the hello-world image. The command **_$ sudo docker run hello-world_** downloads a test image and runs it in a container which when runs, it prints an informational message and exits.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-2.png)
 
-### Build a Docker image
+## Build a Docker image
 
 Docker allows you to package up an application or service with all of its dependencies into a standardized unit. This unit is typically labeled as a Docker image.
 
-## STEP 3: 
+### STEP 3: 
 Cloned the Photosite Repository from GitHub in order to build the Docker Image.
 
 
@@ -41,15 +41,15 @@ Docker image got built successfully.
 
 
 
-## STEP 4: 
+### STEP 4: 
 Created an account in Docker Hub to push my docker images.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-5.png)
 
-### Push Image to Docker Hub
+## Push Image to Docker Hub
 
-## STEP 5: 
+### STEP 5: 
 Push the newly built docker image to Docker Hub.
 
 
@@ -62,7 +62,7 @@ Push the newly built docker image to Docker Hub.
 
 
 
-## STEP 6:
+### STEP 6:
 The image got published in the Docker Hub.
 
 

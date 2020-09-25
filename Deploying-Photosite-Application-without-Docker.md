@@ -18,7 +18,7 @@ Installed Ruby on Ubuntu server referring to the page - https://linuxize.com/pos
 
 
 ## STEP 2:
-Installing Rails on the Ubuntu server.
+Cloning the source code from Github on to the Ubuntu server.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-17.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-17.png)

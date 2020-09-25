@@ -46,3 +46,13 @@ NA
 1. **URL to access Photosite application running in EC2:** [http://34.194.149.201:3000/users/index](http://34.194.149.201:3000/users/index)
 
 
+# SECTION 5
+1. **URL to YouTube Video:** 
+1. **Special Issue 1:** 
+
+# SECTION 6
+1. **URL to YouTube Video:** 
+1. **Special Issue 2:** 
+
+# SECTION 5
+1. **Comparison:** 

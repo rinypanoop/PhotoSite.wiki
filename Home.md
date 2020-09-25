@@ -4,11 +4,11 @@
 This document describes a simple web application(PhotSite) developed in Ruby on Rails using SQLite database and deploy into an Amazon EC2 instance. 
 
 ### Purpose
-The purpose of this project is to get introduced to the cloud computing(EC2), Infrastructure as a Service(AWS), data storage(S2), containerization(Docker), Database(SQLLite), RubyMine an Integrated development environment(IDE) etc.
+The purpose of this project is to get introduced to the cloud computing(EC2), Infrastructure as a Service(AWS), data storage(S3), containerization(Docker), Database(SQLLite), RubyMine an Integrated development environment(IDE) etc.
 
 ### Photosite Application
 **Ruby On Rails**
-Ruby on Rails, or Rails, is a server-side web application framework written in Ruby under the MIT License. Rails is a model–view–controller framework, providing default structures for a database, a web service and web pages. PhotoSite application is developed using Ruby On Rails. 
+Ruby on Rails, or Rails, is a server-side web application framework written in Ruby. Rails is a model–view–controller framework, providing default structures for a database, a web service and web pages. PhotoSite application is developed using Ruby On Rails. 
 
 **Amazon EC2**
 Amazon EC2 is a web service from AWS that provides secure, scalable compute capacity in the cloud. It is designed to help developers with easy deployment and deployment of applications into cloud. PhotoSite application is deployed in EC2.

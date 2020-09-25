@@ -10,7 +10,7 @@ This document describes how to install Docker, build a docker image and push the
 
 ### STEP 1: 
 Installing Docker Engine onto the Ubuntu server (page referred - https://docs.docker.com/engine/install/ubuntu/). 
-Before I installed Docker Engine for the first time on the EC2 machine, I had to set up the Docker repository. Afterward, I could install and update Docker from the repository.
+Before I installed Docker Engine for the first time on the EC2 machine, I had to set up the Docker repository. Afterwards, I could install and update Docker from the repository.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-1.png)

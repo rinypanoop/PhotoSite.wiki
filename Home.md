@@ -48,7 +48,7 @@ NA
 
 # SECTION 5
 1. **URL to YouTube Video:** 
-1. **Special Issue 1:** 
+1. **Special Issue 1:** [https://Special-Issue-1](https://github.com/rinypanoop/PhotoSite/wiki/Special-Issue-1)
 
 # SECTION 6
 1. **URL to YouTube Video:** 

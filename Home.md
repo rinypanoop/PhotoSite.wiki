@@ -28,7 +28,7 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 1. **URL to YouTube Video:** 
 1. **URL to access Photosite application running in EC2:** [http://34.194.149.201:3000/users/index](http://34.194.149.201:3000/users/index)
-1. **URL to Deploying Photosite Application as Docker container:** [https://Deploying-PhotoSite-Application-as-a-Docker-Container](https://github.com/rinypanoop/PhotoSite/wiki/Deploying-PhotoSite-Application-as-a-Docker-Container)
+1. **URL to Deploy Photosite Application as Docker container:** [https://Deploying-PhotoSite-Application-as-a-Docker-Container](https://github.com/rinypanoop/PhotoSite/wiki/Deploying-PhotoSite-Application-as-a-Docker-Container)
 1. **URL to screenshots of Photosite Application:** [https://Photosite-Application-screenshots-from-EC2](https://github.com/rinypanoop/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2) 
 1. **URL to usage of EC2:** [https://Usage-inside-the-Amazon-AWS-console](https://github.com/rinypanoop/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console)
 

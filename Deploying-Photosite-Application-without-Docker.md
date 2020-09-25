@@ -25,7 +25,7 @@ Cloning the source code from Github on to the Ubuntu server.
 
 
 ## STEP 3:
-Deploying the source code from Github to EC2 server.
+When tried to start the application on EC2, faced some issues.
 
 
 
@@ -34,7 +34,7 @@ Deploying the source code from Github to EC2 server.
 
 
 ## STEP 4:
-When tried to start the application on EC2, faced some issues.
+
 
 
 

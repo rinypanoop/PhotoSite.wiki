@@ -34,7 +34,7 @@ Deploying the source code from Github to EC2 server.
 
 
 ## STEP 4:
-When we tried to start the application on EC2, we faced some issues.
+When tried to start the application on EC2, we faced some issues.
 
 
 
@@ -42,7 +42,7 @@ When we tried to start the application on EC2, we faced some issues.
 
 
 ## STEP 5:
-So, we uninstalled the Ruby.
+So, uninstalled the Ruby.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-20.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-20.png)
@@ -60,7 +60,6 @@ Installed other version of Ruby with the previously missing gems.
 Updated the Yarn package.
 
 
-
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-22.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-22.png)
 
 
@@ -69,14 +68,12 @@ Updated the Yarn package.
 Finally, the application started working on the EC2 Ubuntu server.
 
 
-
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-23.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-23.png)
 
 
 
 ## STEP 9:
-When we accessed the page, we got the following logs on the terminal.
-
+When accessed the page in browser, got the following logs on the terminal.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-24.png)

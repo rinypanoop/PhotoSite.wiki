@@ -34,7 +34,7 @@ Deploying the source code from Github to EC2 server.
 
 
 ## STEP 4:
-When tried to start the application on EC2, we faced some issues.
+When tried to start the application on EC2, faced some issues.
 
 
 

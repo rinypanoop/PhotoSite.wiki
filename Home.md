@@ -23,8 +23,6 @@ Docker is an open platform for developing, shipping, and running applications. D
 1. **URL to How PhotoSite application is Dockerized:** [https://Dockerize-Photosite-Application](https://github.com/rinypanoop/PhotoSite/wiki/Dockerize-Photosite-Application-(Docker-Image))
 
 
-***
-
 
 # SECTION 2
 
@@ -33,7 +31,6 @@ Docker is an open platform for developing, shipping, and running applications. D
 1. **URL to usage of EC2:**
 
 
-***
 
 
 # SECTION 3
@@ -43,5 +40,5 @@ NA
 # SECTION 4
 
 
-***
+
 

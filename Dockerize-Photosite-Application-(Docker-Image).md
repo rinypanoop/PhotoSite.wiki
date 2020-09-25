@@ -4,10 +4,9 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 This document describes how to install Docker, build a docker image and push the docker images to Docker Hub.
 
-# Build a Docker image
 
-Docker allows you to package up an application or service with all of its dependencies into a standardized unit. This unit is typically labeled as a Docker image.
 
+### Docker Installation
 
 ## STEP 1: 
 Installing Docker Engine onto the Ubuntu server (page referred - https://docs.docker.com/engine/install/ubuntu/). 
@@ -24,7 +23,9 @@ Installed the Docker Engine and in order to verify the Docker Engine is installe
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-2.png)
 
+### Build a Docker image
 
+Docker allows you to package up an application or service with all of its dependencies into a standardized unit. This unit is typically labeled as a Docker image.
 
 ## STEP 3: 
 Cloned the Photosite Repository from GitHub in order to build the Docker Image.
@@ -46,7 +47,7 @@ Created an account in Docker Hub to push my docker images.
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/docker/doc-5.png)
 
-
+### Push Image to Docker Hub
 
 ## STEP 5: 
 Push the newly built docker image to Docker Hub.

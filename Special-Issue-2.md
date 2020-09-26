@@ -14,7 +14,7 @@ Select Elastic Ips menu under Network & Security from AWS console.
 
 
 ## STEP 2
-Clicking on Allocating Elastic IP address will show the following window.
+Clicking on Allocating Elastic IP address will show the following window, to allocate an IP from AWS pool of IPs.
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-1.png)
 

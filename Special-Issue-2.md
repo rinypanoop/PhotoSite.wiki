@@ -10,6 +10,10 @@ The following steps, explains how to allocate and associate Elastic IPs to an EC
 ## STEP 1
 Select Elastic Ips menu under Network & Security from AWS console.
 
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-5.png)
+
+
+## STEP 2
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-1.png)
 
 

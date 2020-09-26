@@ -6,8 +6,19 @@ When we reboot an EC2 instance, the assigned IP of EC2 instance will be lost and
 
 ## STEP 1
 
-Create an image, choose the EC2 instance and then select the option "Create Image" from Actions.
+
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-1.png)
+
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-2.png)
+
+
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-3.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-3.png)
+
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-4.png)
+
 
 

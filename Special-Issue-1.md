@@ -1,6 +1,6 @@
 # Introduction
 
-## Special Issue 1: "What happens when an instance stops running?"
+### Special Issue 1: "What happens when an instance stops running?"
 
 ## Solution to the Special Issue 1 (Data and running state loss after instance shutdown): 
 

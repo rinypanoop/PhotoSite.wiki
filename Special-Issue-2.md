@@ -1,10 +1,10 @@
 # Introduction
-# Special ISSUE 2 : "what happens when you reboot an instance and what can you do?"
+### Special ISSUE 2 : "what happens when you reboot an instance and what can you do?"
 
 ## Solution to the Special Issue 2: 
 
 When we reboot an EC2 instance, the assigned IP of EC2 instance will be lost and a new IP will be assigned to EC2 instance automatically after reboot.  This makes it difficult for us to share the IP. In order to solve this problem, AWS is providing elastic IPs, which can be  associated to an EC2 instance. Elastic IP will not be changed/lost even after reboot. 
-
+You can have one Elastic IP (EIP) address associated with a running instance at no charge. If you associate additional EIPs with that instance, you will be charged for each additional EIP associated with that instance on a pro rata basis. 
 
 The following steps, explains how to allocate and associate Elastic IPs to an EC2 instance.
 

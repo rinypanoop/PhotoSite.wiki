@@ -18,3 +18,8 @@ We can modify the instance when it is stopped. According to the modifications we
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-3.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-3.png)
 
 
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)
+
+
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-5.png)
+

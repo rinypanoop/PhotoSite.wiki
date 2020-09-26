@@ -37,8 +37,4 @@ TO copy AMI image to a different location of AWS (eg: N-Virginia. to Asia Pacifi
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-7.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-7.png)
 
 
-## STEP 6
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)
-
-## STEP 7
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)

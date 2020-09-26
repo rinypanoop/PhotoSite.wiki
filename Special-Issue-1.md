@@ -2,7 +2,7 @@
 
 ### Special Issue 1: "What happens when an instance stops running?"
 
-## Solution to the Special Issue 1 (Data and running state loss after instance shutdown): 
+### Solution to the Special Issue 1 (Data and running state loss after instance shutdown): 
 
 
 When we stop an instance, the data as well as the running state on that instance store volumes is erased. To prevent data loss from instance store volumes, be sure to back it up to persistent storage. AWS provides persistent storage S3 facility for this kind of storages. We will then be able to use the backed up image to restore, if needed. 

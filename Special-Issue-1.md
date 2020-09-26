@@ -16,13 +16,18 @@ Create an image, choose the EC2 instance and then select the option "Create Imag
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-1.png)
 
 ## STEP 2
-
+A popup window for create image appears.
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-2.png)
 
+
 ## STEP 3
+After creating an image, the following message is displayed.
+
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-3.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-3.png)
 
+
 ## STEP 4
+
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)
 
 ## STEP 5

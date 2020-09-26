@@ -9,17 +9,17 @@ When we stop an instance, the data on any instance store volumes is erased. To k
 We can modify the instance when it is stopped. According to the modifications we will be charged.
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-1.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-1.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-1.png)
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-2.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-2.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-2.png)
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-3.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-3.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-3.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-3.png)
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-4.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)
 
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp-1-5.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-5.png)
 

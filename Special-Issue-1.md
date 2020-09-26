@@ -28,8 +28,14 @@ After creating an image, the following message is displayed.
 
 ## STEP 4
 
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-6.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-6.png)
 
 ## STEP 5
-![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-5.png)
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-7.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-7.png)
 
+
+## STEP 6
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)
+
+## STEP 7
+![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-4.png)

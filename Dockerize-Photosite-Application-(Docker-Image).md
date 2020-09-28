@@ -6,7 +6,7 @@ This document describes how to install Docker, build a docker image and push the
 
 
 
-## Installer Docker
+## Install Docker
 
 ### STEP 1: 
 Installing Docker Engine onto the Ubuntu server (page referred - https://docs.docker.com/engine/install/ubuntu/). 

@@ -24,7 +24,7 @@ Start the container based on our new image using the command **_sudo docker run 
 
 
 ## STEP 3:
-Following screenshot is the home page of the running PhotoSite application, displaying the list of available users.
+Following screenshot is the home page of the running PhotoSite application, displaying the list of available users.(Note- Remaining screenshots of the application is available at [https://github.com/rinypanoop/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2])
 
 
 

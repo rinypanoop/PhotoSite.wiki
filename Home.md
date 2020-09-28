@@ -29,7 +29,7 @@ Docker is an open platform for developing, shipping, and running applications. D
 # SECTION 2
 
 1. **URL to YouTube Video(Demo of Photosite app running via Docker on EC2):** https://www.youtube.com/watch?v=JiJwYZeGxJw
-1. **URL to access Photosite application running in EC2:** [http://34.194.149.201:3000/users/index](http://34.194.149.201:3000/users/index)
+1. **URL to access Photosite application running in EC2:** [http://34.194.149.201:3000/users/index](http://34.194.149.201:3000/users/index) (Note - Currently the application is not working since I have stopped my EC2 instance)
 1. **URL to Deploy Photosite Application as Docker container:** [https://Deploying-PhotoSite-Application-as-a-Docker-Container](https://github.com/rinypanoop/PhotoSite/wiki/Deploying-PhotoSite-Application-as-a-Docker-Container)
 1. **URL to screenshots of Photosite Application:** [https://Photosite-Application-screenshots-from-EC2](https://github.com/rinypanoop/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2) 
 1. **URL to usage of EC2:** [https://Usage-inside-the-Amazon-AWS-console](https://github.com/rinypanoop/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console)
@@ -46,7 +46,6 @@ NA
 1. **URL to setup of EC2 instance with Ruby on Rails(_WITHOUT Docker_) :** [https://Deploying-Photosite-Application-without-Docker](https://github.com/rinypanoop/PhotoSite/wiki/Deploying-Photosite-Application-without-Docker)
 1. **URL to setup of EC2 instance with PhotoSite files on S3:** [https://S3-Storage](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage)
 1. **URL to AWS console where deploy EC2 instance:** [https://Launching-an-EC2-instance](https://github.com/rinypanoop/PhotoSite/wiki/Launching-an-EC2-instance)
-1. **URL to access Photosite application running in EC2:** [http://34.194.149.201:3000/users/index](http://34.194.149.201:3000/users/index)
 
 
 # SECTION 5

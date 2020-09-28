@@ -42,7 +42,7 @@ Create a folder within bucket for better organization of images.
 
 
 ## STEP 5: 
-Upload images to S2 bucket from local computer.
+Upload images to S3 bucket from local computer.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/s3/S3-5.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/s3/S3-5.png)

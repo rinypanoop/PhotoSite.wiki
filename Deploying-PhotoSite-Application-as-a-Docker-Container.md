@@ -14,7 +14,7 @@ Pull the image from docker hub to ubuntu server. To download a particular image,
 
 
 ## STEP 2:
-Start the container based on our new image using **_sudo docker run --publish 3000:3000 --detach  --name ps  rinypanoop/csueb:photosite_**.
+Start the container based on our new image using the command **_sudo docker run --publish 3000:3000 --detach  --name ps  rinypanoop/csueb:photosite_**.
 
 
 

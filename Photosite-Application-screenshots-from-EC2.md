@@ -9,7 +9,7 @@ Following is the application home page displaying the list of available users.
 
 
 
-On clicking on Name(First or Last Name) we navigate to users page, which displays all the corresponding photos posted along with date and comments for each user.
+On clicking on Name(First or Last Name) we navigate to users page, which displays all the corresponding photos posted along with date and comments.
 
 User - 1
 

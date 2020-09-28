@@ -35,7 +35,7 @@ You can view the list of AMI's, if you navigate to AMIs from AWS console.
 
 
 ## STEP 5
-TO copy AMI image to a different location of AWS (eg: N-Virginia. to Asia Pacific), select the copy option from Actions.
+To copy an AMI image to a different location of AWS (eg: N-Virginia to Asia Pacific), select the copy option from Actions.
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-7.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/sp1-7.png)
 
 

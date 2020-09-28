@@ -51,10 +51,10 @@ NA
 
 # SECTION 5
 1. **URL to YouTube Video:** https://www.youtube.com/watch?v=R5y3kddfjkg
-1. **Special Issue 1:** [https://Special-Issue-1](https://github.com/rinypanoop/PhotoSite/wiki/Special-Issue-1)
-1. **Special Issue 2:** 
+1. **URL to Special Issue 1 and 2:** [https://Special-Issue-1](https://github.com/rinypanoop/PhotoSite/wiki/Special-Issue-1)
 
-# SECTION 5
+
+# SECTION 6
+### Additional Information - ### 
 1. **URL to Comparison between EC2 and Elastic Beanstalk:** (https://github.com/rinypanoop/PhotoSite/wiki/EC2-Versus-Elastic-BeanStalk)
 2. **URL to YouTube Video of Photosite application run on the local machine ** https://www.youtube.com/watch?v=Zojqu5BvCQM&t=17s
-3. **URL to 

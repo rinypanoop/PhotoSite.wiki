@@ -27,7 +27,7 @@ Below image shows the allocated elastic IP.
 
 
 ## STEP 4
-To associate an allocated Elastic IP to an EC2 instance, select Associate Elastic IP Address from Actions and, following window will be displayed.
+To associate an allocated Elastic IP to an EC2 instance, select Associate Elastic IP Address from Actions and following window will be displayed.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-3.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/elasticip-3.png)

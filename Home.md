@@ -7,16 +7,16 @@ This document describes a simple web application(PhotSite) developed in Ruby on 
 The purpose of this project is to get introduced to the cloud computing(EC2), Infrastructure as a Service(AWS), data storage(S3), containerization(Docker), Database(SQLLite), RubyMine an Integrated development environment(IDE) etc.
 
 ### Photosite Application
-**Ruby On Rails**
+**Ruby On Rails:**
 Ruby on Rails, or Rails, is a server-side web application framework written in Ruby. Rails is a model–view–controller framework, providing default structures for a database, a web service and web pages. PhotoSite application is developed using Ruby On Rails. 
 
-**Amazon EC2**
+**Amazon EC2:**
 Amazon EC2 is a web service from AWS that provides secure, scalable compute capacity in the cloud. It is designed to help developers with easy deployment and deployment of applications into cloud. PhotoSite application is deployed in EC2.
 
-**Amazon S3**
+**Amazon S3:**
 Amazon Simple Storage Service(S3) is a storage for the Internet. Using the web services interface provided, we can store and retrieve any amount of data, at any time, from anywhere on the web. User images in PhotoSite application are stored in S3.
 
-**Docker**
+**Docker:**
 Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure. PhotoSite application is Dockerized and deployed in EC2.
 
 1. **URL to YouTube Video(EC2 launch):** https://www.youtube.com/watch?v=87p8EcyyaWo&t=155s 

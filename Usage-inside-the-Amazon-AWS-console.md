@@ -18,7 +18,7 @@ Next we see the monitoring graph of the Disk Writes (bytes), Network In (bytes).
 
 
 
-Following is the display of the monitoring graph of the Network Packets In and Out (bytes).
+Following is the display of the monitoring graph of the Network Packets In and Out (bytes and Count).
 
 
 

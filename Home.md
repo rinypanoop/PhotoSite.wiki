@@ -42,7 +42,7 @@ NA
 
 # SECTION 4
 
-1. **URL to YouTube Video:** https://www.youtube.com/watch?v=fL1ytfw83HE
+1. **URL to YouTube Video(PhotoSite app running via Ruby on Rails installed on EC2):** https://www.youtube.com/watch?v=fL1ytfw83HE
 1. **URL to setup of EC2 instance with Ruby on Rails(_WITHOUT Docker_) :** [https://Deploying-Photosite-Application-without-Docker](https://github.com/rinypanoop/PhotoSite/wiki/Deploying-Photosite-Application-without-Docker)
 1. **URL to setup of EC2 instance with PhotoSite files on S3:** [https://S3-Storage](https://github.com/rinypanoop/PhotoSite/wiki/S3-Storage)
 1. **URL to AWS console where deploy EC2 instance:** [https://Launching-an-EC2-instance](https://github.com/rinypanoop/PhotoSite/wiki/Launching-an-EC2-instance)

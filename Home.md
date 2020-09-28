@@ -55,4 +55,6 @@ NA
 1. **Special Issue 2:** 
 
 # SECTION 5
-1. **Comparison:** 
+1. **URL to Comparison between EC2 and Elastic Beanstalk:** (https://github.com/rinypanoop/PhotoSite/wiki/EC2-Versus-Elastic-BeanStalk)
+2. **URL to YouTube Video of Photosite application run on the local machine ** https://www.youtube.com/watch?v=Zojqu5BvCQM&t=17s
+3. **URL to 

@@ -1,7 +1,7 @@
 # SECTION 1
 
 ### Introduction
-This document describes a simple web application(PhotSite) developed in Ruby on Rails using SQLite database and deploy into an Amazon EC2 instance. 
+This document describes a simple web application(PhotSite) developed in Ruby on Rails using SQL-Lite database and deploy into an Amazon EC2 instance. 
 
 ### Purpose
 The purpose of this project is to get introduced to the cloud computing(EC2), Infrastructure as a Service(AWS), data storage(S3), containerization(Docker), Database(SQLLite), RubyMine an Integrated development environment(IDE) etc.

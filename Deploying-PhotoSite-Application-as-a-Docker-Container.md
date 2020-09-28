@@ -5,7 +5,7 @@ This document describes how we use the pre-built image, currently residing in th
 
 
 ## STEP 1:
-Pull the image from docker hub to ubuntu server to run. To download a particular image, or set of images (i.e., a repository), we use command **_docker pull_**.
+Pull the image from docker hub to ubuntu server. To download a particular image, or set of images (i.e., a repository), we use command **_docker pull_**.
 
 
 

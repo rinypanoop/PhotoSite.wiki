@@ -35,7 +35,7 @@ When tried to start the application on EC2, faced some issues.
 
 ## STEP 4:
 
-The Ruby version of Ruby I installed on EC2 and the Ruby version of my GemFile did not match.
+The Ruby version of Ruby I installed on EC2 and the Ruby version of my Gemfile did not match.
 
 
 ![https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-19.png](https://raw.githubusercontent.com/rinypanoop/PhotoSite/master/screenshots/ec2/ec2-19.png)

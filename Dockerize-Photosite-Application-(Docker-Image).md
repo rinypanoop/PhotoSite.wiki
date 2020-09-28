@@ -1,6 +1,6 @@
 # Introduction
 
-Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications.
+Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same way as you manage your applications.
 
 This document describes how to install Docker, build a docker image and push the docker images to Docker Hub.
 

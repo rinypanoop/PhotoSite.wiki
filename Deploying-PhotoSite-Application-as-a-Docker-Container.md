@@ -1,7 +1,7 @@
 # Introduction
 Docker Hub contains many pre-built images that you can pull and try without needing to define and configure your own. The Photosite application is deployed on EC2 featuring our Docker container. 
 
-This document describes how we use the pre-built image, currently residing in the docker hub and pull the image onto our EC2 machine. Once the container starts running on the Ubuntu, we can see our Photosite application running. There is a pictorial demonstration of the various pages of the Photosite application provided in this document with the help of screenshots. Also covered herewith, is the sample screenshot featuring the usage inside the Amazon AWS console.
+This document describes how we use the pre-built image, currently residing in the docker hub and pull the image onto our EC2 machine. Once the container starts running on the Ubuntu, we can see our Photosite application running. There is a pictorial demonstration of the various pages of the Photosite application provided in this document with the help of screenshots. 
 
 
 ## STEP 1:

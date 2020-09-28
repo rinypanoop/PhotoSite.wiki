@@ -1,6 +1,6 @@
 # Introduction
 
-Amazon EC2 is a web service from AWS that provides secure, scalable compute capacity in the cloud. Amazon EC2’s has web service interface, which allows you to get and configure compute capacity with minimal effort. This interface helps to control of the computing resources. You can create an EC2 from a variety of available operating systems, number of cpus, etc. Cost of using these services varies according to the infrastructure we use.
+Amazon EC2 is a web service from AWS that provides secure, scalable compute capacity in the cloud. Amazon EC2’s has web service interface, which allows you to get and configure compute capacity with minimal effort. This interface helps to control of the computing resources. You can create an EC2 from a variety of available operating systems, number of processors, etc. Cost of using these services varies according to the infrastructure we use.
 
 
 # Deploy to EC2
